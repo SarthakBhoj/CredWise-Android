@@ -1,0 +1,261 @@
+/* Custom markdown styles for community messages */
+.community-markdown {
+  line-height: 1.6;
+  color: #1f2937; /* Dark gray for better readability */
+}
+
+.community-markdown h1,
+.community-markdown h2,
+.community-markdown h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #111827; /* Very dark for headers */
+}
+
+.community-markdown h1 {
+  font-size: 1.125rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 0.25rem;
+  color: #1f2937;
+}
+
+.community-markdown h2 {
+  font-size: 1rem;
+  color: #2563eb; /* Blue for section headers */
+  font-weight: 700;
+}
+
+.community-markdown h3 {
+  font-size: 0.875rem;
+  color: #374151; /* Medium gray */
+  font-weight: 600;
+}
+
+.community-markdown p {
+  margin-bottom: 0.75rem;
+  color: #1f2937; /* Dark gray for paragraphs */
+}
+
+.community-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.community-markdown ul,
+.community-markdown ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  color: #1f2937;
+}
+
+.community-markdown li {
+  margin-bottom: 0.25rem;
+  color: #1f2937;
+}
+
+.community-markdown blockquote {
+  border-left: 4px solid #2563eb;
+  padding-left: 1rem;
+  margin: 0.75rem 0;
+  font-style: italic;
+  color: #4b5563; /* Medium gray for quotes */
+  background: #f3f4f6; /* Light gray background */
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+}
+
+.community-markdown code {
+  background: #f3f4f6;
+  color: #dc2626; /* Red for inline code */
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-family:
+    ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo,
+    monospace;
+}
+
+.community-markdown pre {
+  background: #f3f4f6;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  border: 1px solid #e5e7eb;
+}
+
+.community-markdown pre code {
+  background: none;
+  color: #1f2937;
+  padding: 0;
+}
+
+.community-markdown strong {
+  font-weight: 700;
+  color: #111827; /* Very dark for bold text */
+}
+
+.community-markdown em {
+  font-style: italic;
+  color: #4b5563; /* Medium gray for emphasis */
+}
+
+.community-markdown a {
+  color: #2563eb; /* Blue for links */
+  text-decoration: underline;
+  text-decoration-color: rgba(37, 99, 235, 0.3);
+  transition: text-decoration-color 0.2s;
+}
+
+.community-markdown a:hover {
+  text-decoration-color: #2563eb;
+  color: #1d4ed8; /* Darker blue on hover */
+}
+
+/* FORCE ALL MESSAGE TEXT TO BE VISIBLE */
+.community-markdown,
+.community-markdown *,
+.community-markdown p,
+.community-markdown div,
+.community-markdown span,
+.community-markdown li,
+.community-markdown ul,
+.community-markdown ol {
+  color: #000000 !important; /* FORCE BLACK TEXT FOR ALL MESSAGES */
+}
+
+/* AI Explanation specific styling */
+.ai-explanation,
+.ai-explanation * {
+  color: #0f766e !important; /* Teal text for AI explanations */
+}
+
+.ai-explanation strong,
+.ai-explanation b {
+  color: #0f766e !important; /* Teal bold text */
+  font-weight: 700 !important;
+}
+
+.community-markdown h1,
+.community-markdown h2,
+.community-markdown h3 {
+  color: #1e40af !important; /* FORCE BLUE HEADERS FOR ALL */
+  font-weight: 700 !important;
+}
+
+.community-markdown strong,
+.community-markdown b {
+  color: #000000 !important; /* FORCE BLACK BOLD */
+  font-weight: 700 !important;
+}
+
+.community-markdown blockquote {
+  color: #374151 !important; /* FORCE GRAY QUOTES */
+  background: #f3f4f6 !important;
+  border-left: 4px solid #1e40af !important;
+}
+
+.community-markdown code {
+  color: #dc2626 !important; /* FORCE RED CODE */
+  background: #f3f4f6 !important;
+}
+
+.community-markdown a {
+  color: #1e40af !important; /* FORCE BLUE LINKS */
+}
+
+/* FORCE AI BOT TEXT TO BE VISIBLE - STRONGEST OVERRIDE */
+.ai-bot-message,
+.ai-bot-message *,
+.ai-bot-message .community-markdown,
+.ai-bot-message .community-markdown *,
+.ai-bot-message .community-markdown p,
+.ai-bot-message .community-markdown div,
+.ai-bot-message .community-markdown span,
+.ai-bot-message .community-markdown li,
+.ai-bot-message .community-markdown ul,
+.ai-bot-message .community-markdown ol {
+  color: #000000 !important; /* FORCE BLACK TEXT */
+}
+
+.ai-bot-message .community-markdown h1,
+.ai-bot-message .community-markdown h2,
+.ai-bot-message .community-markdown h3 {
+  color: #1e40af !important; /* FORCE BLUE HEADERS */
+  font-weight: 700 !important;
+}
+
+.ai-bot-message .community-markdown strong,
+.ai-bot-message .community-markdown b {
+  color: #000000 !important; /* FORCE BLACK BOLD */
+  font-weight: 700 !important;
+}
+
+.ai-bot-message .community-markdown blockquote {
+  color: #374151 !important; /* FORCE GRAY QUOTES */
+  background: #f3f4f6 !important;
+  border-left: 4px solid #1e40af !important;
+}
+
+.ai-bot-message .community-markdown code {
+  color: #dc2626 !important; /* FORCE RED CODE */
+  background: #f3f4f6 !important;
+}
+
+.ai-bot-message .community-markdown a {
+  color: #1e40af !important; /* FORCE BLUE LINKS */
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .community-markdown {
+    color: #f9fafb;
+  }
+
+  .community-markdown h1,
+  .community-markdown h2,
+  .community-markdown h3 {
+    color: #f9fafb;
+  }
+
+  .community-markdown h2 {
+    color: #60a5fa; /* Light blue for dark mode */
+  }
+
+  .community-markdown p,
+  .community-markdown li {
+    color: #f9fafb;
+  }
+
+  .community-markdown blockquote {
+    background: rgba(55, 65, 81, 0.5);
+    color: #d1d5db;
+    border-left-color: #60a5fa;
+  }
+
+  .community-markdown code {
+    background: #374151;
+    color: #fbbf24;
+  }
+
+  .community-markdown pre {
+    background: #374151;
+    border-color: #4b5563;
+  }
+
+  .community-markdown pre code {
+    color: #f9fafb;
+  }
+
+  .community-markdown strong {
+    color: #f9fafb;
+  }
+
+  .community-markdown a {
+    color: #60a5fa;
+  }
+
+  .community-markdown a:hover {
+    color: #93c5fd;
+  }
+}

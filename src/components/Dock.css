@@ -1,0 +1,120 @@
+.dock-outer {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    width: auto;
+    min-width: max-content;
+}
+
+.dock-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 24px;
+    box-shadow:
+        0 10px 25px -5px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: visible;
+    white-space: nowrap;
+}
+
+.dock-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease-out;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.dock-item:hover {
+    background: rgba(20, 184, 166, 0.1);
+}
+
+.dock-item:focus-visible {
+    outline: 2px solid #14b8a6;
+    outline-offset: 2px;
+}
+
+.dock-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #64748b;
+    transition: color 0.2s ease-out;
+}
+
+.dock-item:hover .dock-icon {
+    color: #14b8a6;
+}
+
+/* Tooltip now appears ABOVE the button */
+.dock-label {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 8px;
+    padding: 6px 12px;
+    background: rgba(30, 41, 59, 0.95);
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 8px;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Arrow pointing DOWN (from tooltip to button) */
+.dock-label::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: rgba(30, 41, 59, 0.95);
+}
+
+/* Active state styling */
+.dock-item.active {
+    background: rgba(20, 184, 166, 0.15);
+}
+
+.dock-item.active .dock-icon {
+    color: #0f766e;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .dock-panel {
+        gap: 4px;
+        padding: 6px 12px;
+        border-radius: 20px;
+    }
+
+    .dock-label {
+        font-size: 11px;
+        padding: 4px 8px;
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "appId": "com.credwise.app",
+    "appName": "CredWise",
+    "webDir": "dist",
+    "server": {
+        "androidScheme": "http",
+        "cleartext": true
+    },
+    "plugins": {
+        "StatusBar": {
+            "style": "DARK",
+            "backgroundColor": "#ffffff",
+            "overlaysWebView": false
+        },
+        "SplashScreen": {
+            "launchShowDuration": 1500,
+            "backgroundColor": "#0F766E",
+            "showSpinner": false
+        }
+    }
+}
